@@ -1,0 +1,19 @@
+{
+  "fragments": {
+    "The argument": "argument"
+  },
+  "images": {
+    "web3-treasury-idea-funding.png": {
+      "width": 563,
+      "left": true
+    },
+    "web3-funding-considerations.png": {
+      "width": 563,
+      "left": true
+    },
+    "web3-treasury-funding-opportunity.png": {
+      "width": 563,
+      "left": true
+    }
+  }
+}
