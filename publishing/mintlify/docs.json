@@ -1,0 +1,61 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Contributors",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#24659A",
+    "light": "#3981BA",
+    "dark": "#194F7C"
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "navigation": {},
+  "navbar": {
+    "links": [
+      {
+        "label": "Web3 Association",
+        "href": "https://web3association.io"
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/proposal/open-source-contributors",
+      "destination": "/overview"
+    },
+    {
+      "source": "/proposal/open-source-contributors/current-funding-landscape",
+      "destination": "/argument/problem-with-idea-funding"
+    },
+    {
+      "source": "/proposal/open-source-contributors/tech-company-comparison",
+      "destination": "/argument/lessons-from-tech-companies"
+    },
+    {
+      "source": "/proposal/open-source-contributors/open-source-contributor-funding",
+      "destination": "/argument/how-contributor-funding-works"
+    },
+    {
+      "source": "/identity/contributor-identity-use-cases",
+      "destination": "/looking-ahead/contributor-identity-use-cases"
+    },
+    {
+      "source": "/related-resources/funding",
+      "destination": "/related-topics/funding"
+    },
+    {
+      "source": "/related-resources/governance",
+      "destination": "/related-topics/governance"
+    },
+    {
+      "source": "/related-resources/income",
+      "destination": "/related-topics/income"
+    },
+    {
+      "source": "/related-resources/treasuries",
+      "destination": "/related-topics/treasuries"
+    }
+  ]
+}
